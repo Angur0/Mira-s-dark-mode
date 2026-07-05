@@ -1,22 +1,12 @@
-/* Make the underlying window background dark */
 body {
     background-color: #1f1f1f !important;
 }
 
-/* 
- * Invert top-level UI containers
- * - #docs-chrome: Contains the title, menus, and toolbar.
- * - #docs-editor: Contains the rulers, background, and the document paper/text.
- */
 #docs-chrome,
 #docs-editor {
     filter: invert(100%) hue-rotate(180deg) !important;
 }
 
-/* 
- * Invert pop-up menus, right-click context menus, tooltips, and dialogs.
- * These are dynamically attached to the <body> so they fall outside the main editors.
- */
 .goog-menu,
 .docs-material-menu,
 .goog-tooltip,
@@ -26,10 +16,6 @@ body {
     filter: invert(100%) hue-rotate(180deg) !important;
 }
 
-/* 
- * Invert the apps side bar (Keep, Tasks, Calendar). 
- * Includes several class variations used by Google.
- */
 .docs-companion-app-switcher-container,
 .companion-app-switcher-container,
 .companion-guest-app-container,
@@ -37,7 +23,6 @@ body {
     filter: invert(100%) hue-rotate(180deg) !important;
 }
 
-/* Revert inversion for images, logos, and profile avatars so they look normal */
 img, 
 image,
 .kix-embedded-object-image,
@@ -47,7 +32,6 @@ image,
     filter: invert(100%) hue-rotate(180deg) !important;
 }
 
-/* Fix cursor visibility (make it black before inversion so it turns white) */
 .kix-cursor-caret {
     border-color: #000 !important;
 }
