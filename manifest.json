@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "Mira's dark mode",
+  "version": "1.0",
+  "description": "A dark mode for Google Docs.",
+  "icons": {
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "*://docs.google.com/document/*"
+      ],
+      "css": [
+        "dark-mode.css"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_end"
+    }
+  ],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "miras-dark-mode@mirrormira.local"
+    }
+  }
+}
